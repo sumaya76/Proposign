@@ -1,0 +1,435 @@
+:root {
+    --theme-color-light: #ffffff;
+    --theme-color-dark: #18191c;
+    --theme-color1: purple;
+    --theme-color2: #2f047a;
+    --bg-theme-color1: var(--theme-color1);
+    --bg-theme-color2: var(--theme-color2);
+    --text-color-bg-theme-color1: #222;
+    --text-color-bg-theme-color2: #fff;
+    --text-color: #6f7174;
+    --headings-color: var(--theme-color2);
+    --link-color: var(--theme-color2);
+    --link-hover-color: var(--theme-color2);
+}
+
+/* btn  */
+
+.theme-btn {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-align: center;
+    white-space: nowrap;
+    -webkit-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+    font-family: var(--title-font);
+    position: relative;
+    font-size: 15px;
+    line-height: 20px;
+    padding: 20px 50px;
+    font-weight: 600;
+    overflow: hidden;
+    z-index: 0;
+    color: var(--theme-color-light);
+    background: var(--theme-color2);
+    border: 2px solid transparent
+}
+
+.theme-btn.hover-light:hover {
+    border: 2px solid var(--theme-color2);
+}
+
+.theme-btn.hover-light:before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: auto;
+    width: 7px;
+    height: 100%;
+    background: var(--theme-color-light);
+    -webkit-transition: all 300ms ease;
+    transition: all 300ms ease;
+    opacity: 0.15;
+    content: "";
+    z-index: -1;
+}
+
+.theme-btn.hover-light:hover {
+    color: var(--theme-color2);
+}
+
+.theme-btn.hover-light:hover:before {
+    width: 100%;
+    opacity: 1;
+}
+
+.play-now {
+    height: 92px;
+    width: 92px;
+    border-radius: 50%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    font-size: 12px;
+    border: 0.5px solid var(--theme-color2);
+    color: #ffffff;
+    -webkit-transition: all 300ms ease;
+    transition: all 300ms ease;
+    -webkit-animation: zoom-one 3s infinite linear;
+    animation: zoom-one 3s infinite linear;
+}
+
+.play-now:before {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    height: 62px;
+    width: 62px;
+    border-radius: 50%;
+    background-color: var(--bg-theme-color2);
+    content: "";
+}
+
+.play-now i {
+    position: relative;
+}
+
+.zoom-one {
+    -webkit-animation: zoom-one 10s infinite linear;
+    animation: zoom-one 10s infinite linear;
+}
+
+.zoom-two {
+    -webkit-animation: zoom-two 5s infinite linear;
+    animation: zoom-two 5s infinite linear;
+}
+
+@-webkit-keyframes zoom-one {
+    0% {
+        -webkit-transform: scale(0.95);
+        transform: scale(0.95);
+    }
+
+    50% {
+        -webkit-transform: scale(1.05);
+        transform: scale(1.05);
+    }
+
+    100% {
+        -webkit-transform: scale(0.95);
+        transform: scale(0.95);
+    }
+}
+
+@keyframes zoom-one {
+    0% {
+        -webkit-transform: scale(0.95);
+        transform: scale(0.95);
+    }
+
+    50% {
+        -webkit-transform: scale(1.05);
+        transform: scale(1.05);
+    }
+
+    100% {
+        -webkit-transform: scale(0.95);
+        transform: scale(0.95);
+    }
+}
+
+@-webkit-keyframes zoom-two {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+
+    50% {
+        -webkit-transform: scale(0.95);
+        transform: scale(0.95);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes zoom-two {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+
+    50% {
+        -webkit-transform: scale(0.95);
+        transform: scale(0.95);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+.sub-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 1.2em;
+    letter-spacing: 0.2rem;
+}
+
+.section-title {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 60px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.btn-style-three:before,
+.btn-style-two:before,
+.btn-style-one:before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: auto;
+    width: 7px;
+    height: 100%;
+    background: var(--theme-color2);
+    -webkit-transition: all 300ms ease;
+    transition: all 300ms ease;
+    opacity: 0;
+    content: "";
+    z-index: -1;
+}
+
+.btn-style-two:before {
+    background: var(--theme-color1);
+}
+
+.btn-style-one {
+    background: var(--theme-color1);
+}
+
+.btn-style-three:hover:before,
+.btn-style-two:hover:before,
+.btn-style-one:hover:before {
+    width: 100%;
+    opacity: 1;
+}
+
+.btn-style-two:before {
+    width: 0px;
+}
+
+.btn-style-two {
+    background: var(--theme-color2);
+}
+
+.btn-style-two:hover {
+    color: var(--theme-color-light);
+}
+
+.btn-style-three {
+    background-color: transparent;
+    color: var(--theme-color2);
+    border: 2px solid var(--theme-color2);
+}
+
+.btn-style-three:hover {
+    color: var(--theme-color-light);
+    border: 2px solid var(--theme-color2);
+}
+
+.btn-style-one:hover {
+    color: var(--theme-color-light);
+    border: 2px solid var(--theme-color2);
+}
+
+/*--------------------------------------------------------------
+# Pricing Section
+--------------------------------------------------------------*/
+.pricing .pricing-item {
+    background-color: var(--surface-color);
+    padding: 30px 30px;
+    box-shadow: 0 3px 20px -2px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    position: relative;
+}
+
+.pricing h3 {
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.pricing h4 {
+    font-size: 48px;
+    color: var(--theme-color1);
+    font-weight: 400;
+}
+
+.pricing h4 sup {
+    font-size: 28px;
+}
+
+.pricing h4 span {
+    font-size: 18px;
+}
+
+.pricing ul {
+    padding: 20px 0;
+    list-style: none;
+    text-align: left;
+    line-height: 20px;
+}
+
+.pricing ul li {
+    padding: 10px 0;
+    display: flex;
+    align-items: flex-start;
+}
+
+.pricing-item li span{
+    font-size: 15px;
+}
+
+.pricing-item li strong {
+    display: block;
+    font-size: 12px;
+    padding-left: 0 !important;
+}
+.pricing-item li span strong{
+    display: block;
+    font-size: 12px;
+    padding-left: 0 !important;
+}
+
+.pricing ul i {
+    color: var(--theme-color2);
+    font-size: 14px;
+    padding-right: 5px;
+}
+
+.pricing ul .na span {
+    text-decoration: line-through;
+}
+
+.pricing .featured {
+    z-index: 10;
+}
+
+.pricing .featured .pricing-item {
+    background: var(--theme-color1);
+}
+
+
+
+.pricing .featured h3,
+.pricing .featured p,
+.pricing .featured h4,
+.pricing .featured h4 span,
+.pricing .featured ul,
+.pricing .featured ul .na,
+.pricing .featured ul i,
+.pricing .featured ul .na i {
+    color: #fff;
+}
+
+.pricing ul .na i {
+    color: #444444;
+}
+
+.pricing .featured .theme-btn {
+    background: var(--theme-color1);
+    color: #fff;
+    border-color: #fff;
+}
+
+.pricing .nav {
+    padding: 2px;
+}
+
+.pricing ul li.nav-item {
+    padding: 0;
+}
+
+.pricing .nav-link {
+    padding: 12px 30px;
+    font-weight: 500;
+    color: #262b47;
+    background: #FFFFFF;
+}
+
+.pricing .nav-item:first-child .nav-link {
+    border-radius: 30px 0 0 30px;
+}
+
+.pricing .nav-item:last-child .nav-link {
+    border-radius: 0 30px 30px 0;
+}
+
+.pricing .nav-link.active {
+    color: #FFFFFF;
+    background: linear-gradient(to bottom right, var(--theme-color1), var(--theme-color2));
+}
+
+.pricing .nav-link2 {
+    padding: 12px 30px;
+    font-weight: 500;
+    color: #262b47;
+    background: #FFFFFF;
+    border: 0;
+}
+
+.pricing .nav-item:first-child .nav-link2 {
+    border-radius: 30px 0 0 30px;
+}
+
+.pricing .nav-item:last-child .nav-link2 {
+    border-radius: 0 30px 30px 0;
+}
+
+.pricing .nav-link2.active {
+    color: #FFFFFF;
+    background: linear-gradient(to bottom right, var(--theme-color1), var(--theme-color2));
+}
+
+.bg-primary-gradient {
+    background: linear-gradient(to bottom right, var(--theme-color1), var(--theme-color2));
+}
+
+.pricing .nav-item .save-abs {
+    position: absolute;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 0;
+    padding: 14px;
+    border-radius: 5px;
+    bottom: -26px;
+    color: var(--theme-color-light);
+    background: var(--theme-color2);
+    display: block;
+    left: -3px;
+    width: 120px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
